@@ -9,6 +9,7 @@ FLink gives you a clean browser UI for any S3-compatible bucket: upload and down
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![Cloudflare R2](https://img.shields.io/badge/Cloudflare-R2-F38020?logo=cloudflare&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)
+[![CI](https://github.com/vryptt-ctrl/flink/actions/workflows/ci.yml/badge.svg)](https://github.com/vryptt-ctrl/flink/actions/workflows/ci.yml)
 
 ## Highlights
 
@@ -36,7 +37,7 @@ FLink gives you a clean browser UI for any S3-compatible bucket: upload and down
 Requirements: **Go 1.27+**, **Node 24+**, and **pnpm** (`corepack enable pnpm`).
 
 ```sh
-git clone <your-repo-url> flink
+git clone https://github.com/vryptt-ctrl/flink.git
 cd flink
 
 cp .env.example .env    # fill in the R2_* values
